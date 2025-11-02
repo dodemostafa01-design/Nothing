@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مشروع دراسي - الصفحة الرئيسية</title>
+    <style>
+        /* الخطوط الأساسية والتنسيق العام */
+        body {
+            /* تعيين خط عربي أنيق */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f8ff; /* خلفية بيضاء مائلة للزرقاء (Mint Cream) */
+            margin: 0;
+            padding: 0;
+            direction: rtl; /* اتجاه النص من اليمين لليسار */
+            text-align: right;
+            color: #333; /* لون نص داكن وأنيق */
+        }
+
+        /* تنسيق الهيدر الفخم باللون اللبني */
+        header {
+            background-color: #4682b4; /* لون لبني غامق (Steel Blue) */
+            color: white;
+            padding: 20px 40px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* لإضافة لمسة فخامة وظل */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em; /* حجم كبير للعنوان */
+        }
+
+        /* تنسيق القائمة/شريط التنقل */
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-right: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease; /* تأثير حركي للمسة الفخامة */
+        }
+
+        nav ul li a:hover {
+            background-color: rgba(255, 255, 255, 0.2); /* تأثير عند مرور الماوس */
+        }
+
+        /* تنسيق المحتوى الرئيسي */
+        main {
+            padding: 40px;
+            max-width: 1200px;
+            margin: 20px auto;
+            background-color: white;
+            border-radius: 10px; /* حواف مستديرة للمسة عصرية */
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #4682b4; /* استخدام اللون اللبني في العناوين الداخلية */
+            border-bottom: 3px solid #add8e6; /* خط تحت العنوان بلون لبني أفتح */
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .empty-section {
+            min-height: 200px; /* لتبدو كقسم جاهز لإضافة المحتوى */
+            border: 2px dashed #add8e6;
+            padding: 20px;
+            text-align: center;
+            color: #6c757d;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        /* تنسيق الفوتر (تذييل الصفحة) */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #4682b4;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>مشروعي الدراسي الفخم</h1>
+        <nav>
+            <ul>
+                <li><a href="#">الصفحة الرئيسية</a></li>
+                <li><a href="#">الدروس</a></li>
+                <li><a href="#">الملخصات</a></li>
+                <li><a href="#">تواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>مرحباً بك! ابدأ هنا بإضافة موادك الدراسية</h2>
+
+        <div class="empty-section">
+            <p><strong>القسم الأول: مقدمة المشروع</strong></p>
+            <p>هنا يمكنك إضافة نص، صور، أو فيديوهات تخص هذا القسم.</p>
+        </div>
+
+        <div class="empty-section">
+            <p><strong>القسم الثاني: محتوى الدرس الرئيسي</strong></p>
+            <p>أضف نقاطك، جداولك، وشروحاتك التفصيلية هنا.</p>
+        </div>
+
+        <div class="empty-section">
+            <p><strong>القسم الثالث: المراجع والمصادر</strong></p>
+            <p>أضف قائمة بالمصادر التي اعتمدت عليها.</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2024 مشروع دراسي. جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+</html>
